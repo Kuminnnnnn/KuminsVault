@@ -67,4 +67,15 @@
 67. what are some approaches to decoupling
 68. why amphibians are sensitive (2)
 69. what are the six major threats to amphibians
-70. 
+70. what is chytrid
+71. how do american bullfrogs affect amphibians
+72. what is atrazine
+73. Chinese giant salamanders
+74. what is island fox
+75. give 4 reasons of islands being natural experiments
+76. what is island syndrome
+77. why did fox populations crash?
+	1. northern islands
+	2. catalina island
+78. four recovery strategies
+79. what is sentinel animals
