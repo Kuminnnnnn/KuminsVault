@@ -20,3 +20,11 @@
 20. what are the four main types of noise pollution
 21. what dB is the recommanded max threshold
 22. what are the effects of noise pollution
+23. what are some solutions to noise pollution
+24. what is MSW
+25. why so much MSW
+26. what are the 5 ways of waste disposal
+27. what are the environmental impacts of these waste disposal meathods
+28. what are the EPA siting rules for landfill
+29. what are the two types of recycling
+30. what is California Senate Bill 1383
