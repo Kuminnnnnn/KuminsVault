@@ -28,3 +28,43 @@
 28. what are the EPA siting rules for landfill
 29. what are the two types of recycling
 30. what is California Senate Bill 1383
+31. what are the 4 main controls on Earth's climate
+32. what are the three main variables of milankovitch cycle
+33. how will the distribution of continent affect earth's climate
+34. how will volcanic eruptions affect earth's climate
+35. how will CO2 affect earth climate
+36. what are some common proxies of paleoclimatology
+37. how can ice cores store data
+38. how can tree rings store data
+39. what is dendrochronology
+40. how far back in time can tree rigns track data
+41. how can foraminifera tell data
+42. what is GWP
+43. Name 5 GHGs
+44. how do we know human plays a role in climate change
+45. what are some uncertainties in models
+46. List 8 effects of climate change
+47. what are some solutions of climate change
+48. what is climate justice
+49. what is neo-classical economics
+50. what are some assumptions of neo-classical economics
+51. what is the major drawback of noe-classical economics considering ecolly
+52. what is externalities
+53. what is pareto efficiency
+54. what is pareto improvement
+55. what does on/inside the production frontier mean
+56. what is environmental economics
+57. social cost = ? + ?
+58. what is one advantage of environmental economics considering ecology
+59. what are some governmental tools of environmental economics
+60. what is valuation
+61. what are the three types of valuation
+62. what is ecological economics
+63. what are the differences of environmental and ecological econ
+64. how to resolve uneconomic growth
+65. what is decoupling
+66. what are the two types of decoupling
+67. what are some approaches to decoupling
+68. why amphibians are sensitive (2)
+69. what are the six major threats to amphibians
+70. 
